@@ -2,7 +2,7 @@
 # Exercise: Django MVT – CRUD Operations
 # Title: Book Management System
 ## Register No:26018936
-## Date:15-11-26
+## Date:30-11-26
 
 ## Aim: To develop a simple Book Management System using Django MVT architecture and perform CRUD operations using Django ORM.
 
